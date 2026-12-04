@@ -270,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/RahulMahawar310/DSA/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/RahulMahawar310/DSA/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/RahulMahawar310/DSA/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/RahulMahawar310/DSA/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/RahulMahawar310/DSA/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/RahulMahawar310/DSA/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/RahulMahawar310/DSA/tree/master/0402-remove-k-digits) |
@@ -354,4 +355,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RahulMahawar310/DSA/tree/master/0005-longest-palindromic-substring) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/RahulMahawar310/DSA/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->

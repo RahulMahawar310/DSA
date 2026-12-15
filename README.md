@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/RahulMahawar310/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/RahulMahawar310/DSA/tree/master/0045-jump-game-ii) |
 | [0047-permutations-ii](https://github.com/RahulMahawar310/DSA/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/RahulMahawar310/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/RahulMahawar310/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/RahulMahawar310/DSA/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/RahulMahawar310/DSA/tree/master/0057-insert-interval) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/RahulMahawar310/DSA/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/RahulMahawar310/DSA/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/RahulMahawar310/DSA/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/RahulMahawar310/DSA/tree/master/0075-sort-colors) |
 | [0164-maximum-gap](https://github.com/RahulMahawar310/DSA/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/RahulMahawar310/DSA/tree/master/0169-majority-element) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RahulMahawar310/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/RahulMahawar310/DSA/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/RahulMahawar310/DSA/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/RahulMahawar310/DSA/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/RahulMahawar310/DSA/tree/master/0065-valid-number) |
 | [0071-simplify-path](https://github.com/RahulMahawar310/DSA/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/RahulMahawar310/DSA/tree/master/0072-edit-distance) |
@@ -213,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RahulMahawar310/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/RahulMahawar310/DSA/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/RahulMahawar310/DSA/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/RahulMahawar310/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/RahulMahawar310/DSA/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RahulMahawar310/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/RahulMahawar310/DSA/tree/master/0141-linked-list-cycle) |

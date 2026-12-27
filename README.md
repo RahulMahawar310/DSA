@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/RahulMahawar310/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/RahulMahawar310/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/RahulMahawar310/DSA/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/RahulMahawar310/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/RahulMahawar310/DSA/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/RahulMahawar310/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/RahulMahawar310/DSA/tree/master/0053-maximum-subarray) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RahulMahawar310/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/RahulMahawar310/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RahulMahawar310/DSA/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/RahulMahawar310/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/RahulMahawar310/DSA/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/RahulMahawar310/DSA/tree/master/0077-combinations) |
 | [0131-palindrome-partitioning](https://github.com/RahulMahawar310/DSA/tree/master/0131-palindrome-partitioning) |
